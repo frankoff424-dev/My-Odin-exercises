@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function add7(number) {
+            return console.log(number + 7)
+        }
+        add7(10)
+
+
+        function multiply(num1, num2) {
+            return console.log(num1 * num2)
+        }
+        multiply(3, 2)
+
+
+        function capitalize(word) {
+            word = word.toLowerCase()
+            let firstletter = word.charAt(0)
+            firstletter = firstletter.toUpperCase()
+            return console.log(firstletter + word.slice(1))
+        }
+        capitalize("frank")
+
+        // OR
+
+        function capitalize2(word) {
+            word = word.toLowerCase();
+            return word[0].toUpperCase() + word.slice(1);
+        }
+
+        console.log(capitalize2("SAM")); // Frank
+
+        function lastLetter(string) {
+            return console.log(string[string.length - 1])
+        }
+        lastLetter("FRANK")
+    </script>
+</body>
+
+</html>
