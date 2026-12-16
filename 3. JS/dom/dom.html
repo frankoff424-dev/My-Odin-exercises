@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>THE TITLE OF YOUR WEBPAGE</h1>
+    <div id="container"></div>
+</body>
+
+<script>
+    // your JavaScript file
+    const container = document.querySelector("#container");
+
+    const content = document.createElement("div");
+    content.classList.add("content");
+    content.textContent = "This is the glorious text-content!";
+
+    const para = document.createElement("p")
+    para.textContent = "Hi I am red!"
+    para.style.color = "red"
+
+    const h3 = document.createElement("h3")
+    h3.textContent = "I’m a blue h3!"
+    h3.style.color = "blue"
+
+    const bigDiv = document.createElement("div")
+    bigDiv.setAttribute("style", "background: pink; border: 1px solid black; ")
+
+    const h1 = document.createElement("h1")
+    h1.textContent ="I’m in a div"
+
+    const divp = document.createElement("p")
+    divp.textContent ="Me too"
+    
+
+
+    container.appendChild(content);
+    container.appendChild(para);
+    container.appendChild(h3)
+    container.appendChild(bigDiv)
+
+    bigDiv.appendChild(h1)
+    bigDiv.appendChild(divp)
+
+
+</script>
+
+</html>

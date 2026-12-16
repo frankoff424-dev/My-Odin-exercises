@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Method 1 in the html    -->
+    <button onclick="alertFunction1()">CLICK ME BABY</button>
+    <!-- Method 2 and 3 -->
+    <button id="btn1">CLICK ME BABY</button>
+    <button id="btn">CLICK ME BABY</button>
+
+    <script>
+
+        // METHOD 1
+        function alertFunction1() {
+            alert("YAY! YOU DID IT!");
+        }
+
+
+
+
+        function alertFunction() {
+            alert("YAY! YOU DID IT!");
+        }
+
+
+
+        // METHOD 2
+        const btn1 = document.querySelector("#btn1");
+        btn1.onclick = alertFunction;
+
+        // METHOD 3
+        const btn = document.querySelector("#btn");
+        btn.addEventListener("click", alertFunction);
+
+
+        btn.addEventListener("click", function (e) {
+            console.log(e);
+        });
+
+        btn.addEventListener("click", function (e) {
+            console.log(e.target);
+        });
+
+        btn.addEventListener("click", function (e) {
+            e.target.style.background = "blue";
+        });
+
+
+    </script>
+</body>
+
+</html>
