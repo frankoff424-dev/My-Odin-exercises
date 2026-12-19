@@ -31,8 +31,18 @@
                 console.log(`Hi! I'm ${this.name[0]}.`);
             },
         };
+
+
+
+        person["name"]["last"] = "Cratchit";
+        person["eyes"] = "hazel";
+        person.farewell = function () {
+            console.log("Bye everybody!");
+        };
+
         console.log(person["name"]["first"])
         console.log(person.name.last);
+        person.farewell();
     </script>
 </body>
 
