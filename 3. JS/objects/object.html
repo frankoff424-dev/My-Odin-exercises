@@ -31,7 +31,10 @@
                 console.log(`Hi! I'm ${this.name[0]}.`);
             },
         };
-
+        const myDataName = "height";
+        const myDataValue = "1.75m";
+        person[myDataName] = myDataValue;
+        console.log(person.height)
 
 
         person["name"]["last"] = "Cratchit";
@@ -43,6 +46,25 @@
         console.log(person["name"]["first"])
         console.log(person.name.last);
         person.farewell();
+
+
+        // this
+        const person1 = {
+            name: "Chris",
+            introduceSelf() {
+                console.log(`Hi! I'm ${this.name}.`);
+            },
+        };
+
+        const person2 = {
+            name: "Deepti",
+            introduceSelf() {
+                console.log(`Hi! I'm ${this.name}.`);
+            },
+        };
+
+        person1.introduceSelf()
+        person2.introduceSelf()
     </script>
 </body>
 
