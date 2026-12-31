@@ -5,14 +5,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        button {
+            margin-top: 5px;
+        }
+    </style>
 </head>
 
 <body>
-    <!-- name lets the backend know whatsapp -->
+    <!--
+    action is where the input get submitted 
+    methid is either post or get
+    name lets the backend know whatsapp
+     -->
     <form action="" method="post">
+        <!-- text -->
         <label for="first_name">First Name</label><br>
-        <input type="text" id="first_name" placeholder="John.." name="first_name">
+        <input type="text" id="first_name" placeholder="John.." name="first_name"><br>
+
+        <!-- email -->
+        <label for="user_email">Email Address:</label><br>
+        <input type="email" id="user_email" name="email" placeholder="you@example.com"><br>
+
+        <!-- password -->
+        <label for="user_password">Password:</label><br>
+        <input type="password" id="user_password" name="password"><br>
+
+        <!-- numbers -->
+        <label for="amount">Amount:</label><br>
+        <input type="number" id="amount" name="amount"><br><br>
+
+        <!-- date -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        <!-- textarea -->
+        <textarea rows="10" cols="60">Hello.....</textarea>
+
     </form><br>
+    <hr>
+
+
 
     <!-- form control outside form -->
     <div>
@@ -20,7 +53,6 @@
         <input type="text" id="username"><br>
         <button class="greet-btn">Greet Me</button>
     </div>
-
     <h1 class="greeting"></h1>
 
 
